@@ -1,0 +1,6 @@
+[
+    { "enabled": true, "symbol": "ETH/USDT:USDT", "down": 3750, "up": 3790, "stepAlert": 0.01},
+    { "enabled": true, "symbol": "USELESS/USDT:USDT",  "down": 0.282, "up": 0.3, "stepAlert": 0.02},
+    { "enabled": true, "symbol": "SEI/USDT:USDT",      "down": 0.3,  "up": 0.467, "stepAlert": 0.02}
+  ]
+  
